@@ -1,0 +1,23 @@
+[
+  {
+    "name": "pfsense",
+    "version": "0.7.0",
+    "repository": "https://github.com/Ripsandsplits/First30-pfSense",
+    "commit": "8a8cf67e369017208260a7a47c428e667ed2eacb",
+    "tree": "5eb0643bdffb50ab4f251f5efd3546135ac928a3"
+  },
+  {
+    "name": "opnsense",
+    "version": "1.2.0",
+    "repository": "https://github.com/Ripsandsplits/First30-OPNsense",
+    "commit": "fb88d197f218d2fccf0aa8b4def315794cc20744",
+    "tree": "993a01af981e4a2f55bf0fb6f5ad379c39a48628"
+  },
+  {
+    "name": "vyos",
+    "version": "0.3.0",
+    "repository": "https://github.com/Ripsandsplits/First30-VyOS",
+    "commit": "d4f7ca5ac0c7606d3af6dc944d58e04645b0e9d0",
+    "tree": "da29fd252a9f9290e69e87cb2faab5d73201920b"
+  }
+]

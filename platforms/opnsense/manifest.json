@@ -1,0 +1,43 @@
+{
+  "name": "first30-opnsense",
+  "version": "1.2.0",
+  "prepared_date": "2026-12-13",
+  "date_timezone": "America/Los_Angeles",
+  "entrypoint": "first30-opnsense.sh",
+  "entrypoint_sha256": "9618cfafadaae3a7d238560c567db4567df109a02d01601837db125b0ac388fa",
+  "php_helpers": true,
+  "default_vault": "/root/bk-opnsense",
+  "input_script": "first30-pfsense.sh 1.0.0",
+  "input_sha256": "61e8924871b6d49797ae08430f9958ed1a04562a0033931d1548fb4138ad04ac",
+  "upstream_core_commit": "906d6da2c70c6dc59660fba52ac00fb5a7036ef5",
+  "validation": {
+    "shell_static_mocked_checks": 127,
+    "native_adapter_assertions": 58,
+    "host_api_operations": "simulated",
+    "upstream_rule_auth_review_code": "executed",
+    "live_opnsense_integration": false,
+    "shell_access_menu_checks": 30,
+    "access_adapter_checks": 114,
+    "access_php_versions": [
+      "8.3.36",
+      "8.4.27",
+      "8.5.12"
+    ],
+    "upstream_xml_and_user_routines": "executed with simulated host and persistence",
+    "total_distinct_checks": 375,
+    "recovery_checks": 46,
+    "recovery_php_versions": [
+      "8.3.36",
+      "8.4.27",
+      "8.5.12"
+    ]
+  },
+  "previous_entrypoint_sha256": "8baf3dd7eb8df8670e0de6d5a2a0a4bed00afc0c60d8d0d968f022eea8ffff05",
+  "access_upstream_core_commit": "218c59f0984fc8adeffa9ed6ba746ea4c5360700",
+  "access_menus": {
+    "30": "users",
+    "31": "keys"
+  },
+  "recovery_menu": 32,
+  "recovery_guide": "RECOVERY.md"
+}

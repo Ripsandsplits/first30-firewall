@@ -1,0 +1,12 @@
+{
+  "name": "first30-opnsense-development-tests",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "python3 check-shell.py && python3 check-access-menu.py && node check-native.mjs && node check-access.mjs && node check-recovery.mjs"
+  },
+  "dependencies": {
+    "@php-wasm/node": "3.1.64",
+    "@php-wasm/universal": "3.1.64"
+  }
+}

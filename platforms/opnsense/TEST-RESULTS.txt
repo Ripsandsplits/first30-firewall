@@ -1,0 +1,402 @@
+First30 for OPNsense 1.2.0
+Workstation results for December 13, 2026 (America/Los_Angeles)
+
+375 checks passed across five suites. Host operations, the native restore
+writer, privileged terminal operations and live FreeBSD behavior were
+simulated. The recovery tests use real PHP OpenSSL and independent Node
+decryption at production cost. Repeated negative fixtures reduce the work
+factor for speed. The access suite exercised OPNsense XML and user routines.
+See VALIDATION.md and RECOVERY.md for the VM acceptance steps.
+
+PASS POSIX shell syntax
+PASS every original named command mode retained (44)
+PASS exact original hunt checklist order retained
+PASS all 29 numbered menu choices retained
+PASS no duplicate shell function definitions
+PASS hunt callback exists: chk_decoy
+PASS hunt callback exists: chk_trap
+PASS hunt callback exists: chk_clock
+PASS hunt callback exists: chk_ips
+PASS hunt callback exists: chk_rat
+PASS hunt callback exists: chk_c2
+PASS hunt callback exists: chk_udp
+PASS hunt callback exists: chk_exe
+PASS hunt callback exists: chk_procs
+PASS hunt callback exists: chk_mem
+PASS hunt callback exists: chk_svc
+PASS hunt callback exists: chk_kthread
+PASS hunt callback exists: chk_shells
+PASS hunt callback exists: chk_spam
+PASS hunt callback exists: chk_sniff
+PASS hunt callback exists: chk_preload
+PASS hunt callback exists: chk_pam
+PASS hunt callback exists: chk_pam2
+PASS hunt callback exists: chk_pkg
+PASS hunt callback exists: chk_sudo
+PASS hunt callback exists: chk_polkit
+PASS hunt callback exists: chk_accounts
+PASS hunt callback exists: chk_passhash
+PASS hunt callback exists: chk_shares
+PASS hunt callback exists: chk_keys
+PASS hunt callback exists: chk_sshd
+PASS hunt callback exists: chk_sshmatch
+PASS hunt callback exists: chk_logins
+PASS hunt callback exists: chk_domain
+PASS hunt callback exists: chk_trip
+PASS hunt callback exists: chk_jobs
+PASS hunt callback exists: chk_init
+PASS hunt callback exists: chk_hooks
+PASS hunt callback exists: chk_shellinit
+PASS hunt callback exists: chk_tamper
+PASS hunt callback exists: chk_web
+PASS hunt callback exists: chk_temp
+PASS hunt callback exists: chk_rootkit
+PASS hunt callback exists: chk_logs
+PASS hunt callback exists: chk_mac
+PASS hunt callback exists: chk_ci
+PASS hunt callback exists: chk_k8s
+PASS hunt callback exists: chk_k8s2
+PASS hunt callback exists: chk_db
+PASS hunt callback exists: chk_ransom
+PASS hunt callback exists: chk_bait
+PASS hunt callback exists: chk_bugs
+PASS hunt callback exists: audit_check
+PASS hunt callback exists: decoy_rearm
+PASS non-OPNsense guard and exit status: ad
+PASS non-OPNsense guard and exit status: all
+PASS non-OPNsense guard and exit status: auditd
+PASS non-OPNsense guard and exit status: backup
+PASS non-OPNsense guard and exit status: bait
+PASS non-OPNsense guard and exit status: block
+PASS non-OPNsense guard and exit status: bugs
+PASS non-OPNsense guard and exit status: c2
+PASS non-OPNsense guard and exit status: decoy
+PASS non-OPNsense guard and exit status: domain
+PASS non-OPNsense guard and exit status: evidence
+PASS non-OPNsense guard and exit status: facts
+PASS non-OPNsense guard and exit status: findpass
+PASS non-OPNsense guard and exit status: fw-restore
+PASS non-OPNsense guard and exit status: harden
+PASS non-OPNsense guard and exit status: hunt
+PASS non-OPNsense guard and exit status: kick
+PASS non-OPNsense guard and exit status: kit
+PASS non-OPNsense guard and exit status: lock-svc
+PASS non-OPNsense guard and exit status: nets
+PASS non-OPNsense guard and exit status: note
+PASS non-OPNsense guard and exit status: notes
+PASS non-OPNsense guard and exit status: plumbing
+PASS non-OPNsense guard and exit status: preflight
+PASS non-OPNsense guard and exit status: protect
+PASS non-OPNsense guard and exit status: quiet
+PASS non-OPNsense guard and exit status: recon
+PASS non-OPNsense guard and exit status: reminders
+PASS non-OPNsense guard and exit status: report
+PASS non-OPNsense guard and exit status: restore
+PASS non-OPNsense guard and exit status: scrub
+PASS non-OPNsense guard and exit status: sos
+PASS non-OPNsense guard and exit status: ssh
+PASS non-OPNsense guard and exit status: trace
+PASS non-OPNsense guard and exit status: trip
+PASS non-OPNsense guard and exit status: unblock
+PASS non-OPNsense guard and exit status: undo-harden
+PASS non-OPNsense guard and exit status: undo-lock-svc
+PASS non-OPNsense guard and exit status: undo-quiet
+PASS non-OPNsense guard and exit status: undo-ssh
+PASS non-OPNsense guard and exit status: unprotect
+PASS non-OPNsense guard and exit status: user
+PASS help works without OPNsense
+PASS error explainer uses OPNsense tools
+PASS terminal-control output is sanitized
+PASS selected recovered tgz file is used
+PASS original tgz selection retained
+PASS invalid tgz selection cancels
+PASS selected recovered json file is used
+PASS original json selection retained
+PASS invalid json selection cancels
+PASS team note persisted
+PASS network settings persisted
+PASS protected address persisted
+PASS refuses block of scorer
+PASS refuses block of own SSH
+PASS refuses block of gateway/local IP
+PASS refuses block of DNS
+PASS refuses block of CIDR covering protected sources
+PASS allowed block is canonicalized and applied
+PASS failed unblock retains saved block
+PASS successful unblock removes saved block
+PASS empty reminders return a single zero
+PASS restore rejects parent traversal
+PASS restore rejects symlinked parents
+PASS lock-svc reports its limit without service mutation
+PASS first bait/decoy count is a single zero
+PASS failed snapshot cannot become the baseline
+PASS failed procstat inspection stops executable inventory
+PASS failed native service inventory fails the snapshot
+PASS process termination refuses UID drift and system users
+PASS GUI-only user does not trigger process termination
+PASS only the exact selected UID is passed to pkill
+127 shell/static checks passed; native OS mutations were mocked.
+
+PASS users platform check
+PASS keys platform check
+PASS users-disable platform check
+PASS users-enable platform check
+PASS keys-disable platform check
+PASS keys-enable platform check
+PASS menu and CLI help
+PASS recovery submenu route
+PASS visible numbered menu choices
+PASS lists return without a change prompt
+PASS users disable binds the same snapshot and literal rows to list, preview and apply
+PASS users disable confirmation after preview
+PASS users enable binds the same snapshot and literal rows to list, preview and apply
+PASS users enable confirmation after preview
+PASS keys disable binds the same snapshot and literal rows to list, preview and apply
+PASS keys disable confirmation after preview
+PASS keys enable binds the same snapshot and literal rows to list, preview and apply
+PASS keys enable confirmation after preview
+PASS row cancellation ''
+PASS row cancellation '0'
+PASS default denial ''
+PASS default denial 'no'
+PASS default denial 'y'
+PASS hash failure never reaches confirmation or apply
+PASS list failure never reaches confirmation or apply
+PASS preview failure never reaches confirmation or apply
+PASS failed apply reports recovery guidance
+PASS shell passes the row selection as a single literal argument
+PASS unknown menu choice does not select a tool
+PASS no interactive row selection from a pipe
+30 shell access-menu checks passed on a simulated terminal.
+
+PASS numeric address/prefix accepted: 192.0.2.1
+PASS numeric address/prefix accepted: 192.0.2.77/24
+PASS numeric address/prefix accepted: 2001:db8::123/64
+PASS numeric address/prefix accepted: ::1
+PASS malformed address rejected: 1.2.3.999
+PASS malformed address rejected: 192.0.2.1/33
+PASS malformed address rejected: ::/129
+PASS malformed address rejected: x;id
+PASS malformed address rejected: 192.0.2.1/2/3
+PASS network host bits normalized
+PASS IPv6 containment and family isolation
+PASS OPNsense native capability check: {
+PASS native comma-separated effective privilege/group inventory
+PASS account report omits password hashes and key contents
+PASS OPNsense disabled=0 is active, not a presence-based disabled flag
+PASS GUI-only managed account can be selected without an OS login
+PASS persistent native OPNsense block
+PASS all-interface OPNsense floating block flags
+PASS created rules have independent UUID attributes
+PASS actual upstream renderer emits valid broad logged/quick rules; active labels need no descriptions
+PASS block preserves NAT and all current MVC models
+PASS native configuration lock and correct synchronous reload used
+PASS unblock removes only tagged host rules
+PASS unrestricted block refused
+PASS tripwire adds both families for each port
+PASS tripwire uses non-empty OPNsense logging and firewall-self TCP destination
+PASS tripwire records actual native OPNsense hash labels
+PASS tripwire removal preserves business rule
+PASS failed reload rolls back saved filter change
+PASS missing active native hash labels cause rollback
+PASS native rules.debug.error is treated as a failed filter load
+PASS OPNsense write_config=-1 is treated as failure
+PASS configuration drift detected under native lock without overwriting GUI edit
+PASS post-save independent edits are not adopted as rollback targets
+PASS HA peer synchronization blocks automatic persistent change
+PASS OPNsense firewall snapshot created
+PASS firewall restore includes current MVC Firewall and legacy sections
+PASS firewall restore preserves users/system and unrelated models
+PASS pfSense/unknown snapshot schema refused
+PASS managed disable saves OPNsense BooleanField and regenerates only selected OS account
+PASS single-account change preserves OS-only accounts, root and password material
+PASS enable removes disabled policy flag
+PASS deprivilege removes only target UID from CSV group members and normalizes native group input
+PASS only the affected native group is regenerated
+PASS GUI-only account policy changes without inventing an OS account
+PASS deprivilege leaves unrelated CSV groups untouched
+PASS managed key removal persists and regenerates selected account
+PASS delete removes selected managed/OS identity
+PASS delete retains the home and never requests recursive deletion
+PASS built-in root/UID-0 user protected
+PASS current login account protected
+PASS configured versus OS UID drift refused
+PASS stale OS login with no saved shell requires explicit reconciliation
+PASS per-user cron must be preserved/removed explicitly before deletion
+PASS ambiguous native service name refused
+PASS opaque native key selects exact service instance
+PASS native resolver mismatch refuses a potentially wrong instance
+PASS nocheck service status is explicitly qualified
+58 native adapter assertions passed. OPNsense host APIs/OS actions were simulated; upstream rule rendering and auth review routines were exercised.
+
+PASS unmodified embedded PHP syntax on 8.3.36
+PASS reference fingerprint agrees with OpenSSH ssh-keygen
+PASS read-only numbered account inventory includes shell and GUI identities
+PASS inherited page-all, disabled=0 and non-comment line count
+PASS three individually addressable keys, including two identical public keys
+PASS SHA256 and duplicate visibility across owners
+PASS option values and material hidden, freeform comment displayed
+PASS owner filter preserves duplicate totals and row IDs
+PASS compact interactive list omits long CLI identifiers
+PASS unknown owner filter refused
+PASS read-only list rejects apply
+PASS apply requires reviewed digest
+PASS row selections require a snapshot
+PASS disable requires console readiness
+PASS unknown or stale key identifier refused
+PASS mixed row and identity selection refused
+PASS invalid selection refused "0"
+PASS invalid selection refused "-1"
+PASS invalid selection refused "2,"
+PASS invalid selection refused "2,,3"
+PASS invalid selection refused "2-3"
+PASS invalid selection refused "2;id"
+PASS invalid selection refused "2 99"
+PASS invalid selection refused "01"
+PASS invalid selection refused "2\n3"
+PASS root protection rejects entire batch
+PASS system-scoped identity protected
+PASS wrong account state refused
+PASS OS-only identity refused
+PASS preview deduplicates rows and identifies the two users
+PASS list, preview and refusals neither save nor synchronize accounts
+PASS one verified shell and GUI batch
+PASS policy persisted through native XML conversion and live keys removed for disabled owner
+PASS one save, no GUI-only OS account and only selected callbacks
+PASS native lock verified without touching unmanaged users
+PASS verified backup matches exact pre-change XML and completion is journaled
+PASS no credentials, option values or comments in access journal
+PASS recovery XML and journal are private
+PASS stale user selection refused
+PASS explicit usernames re-enable both selected users
+PASS re-enable restores original accounts, keys, group memberships and unrelated XML
+PASS individual key preview warns about other enabled copies
+PASS stable key ID selects the exact option-bearing line
+PASS only selected line replaced, CRLF, blanks, comments and other keys retained
+PASS native key serialization matches, other owner and password database unchanged
+PASS account inventory excludes ordinary comments and disabled markers
+PASS disabled keys are restorable, state changes invalidate only affected IDs
+PASS pre-disable identifier cannot restore a changed key
+PASS mixed key states reject the whole batch
+PASS individual key re-enable succeeds
+PASS multi-owner selection warns on last entries and computes remaining copies for whole batch
+PASS one regeneration per owner for a multi-key change
+PASS multi-owner restore works
+PASS individual root key can be disabled with explicit recovery confirmation and warning
+PASS root key re-enable preserves integrated authentication
+PASS certificate and security-key entries, malformed lines and terminal escaping
+PASS certificate fingerprint uses the underlying public key
+PASS malformed disabled marker is never restored
+PASS unsupported key line aborts a batch
+PASS invalid base64 field refused
+PASS NUL byte in key field refused
+PASS oversize key field refused
+PASS duplicate configured UID refused
+PASS ambiguous username refused
+PASS last active administrator protected with root disabled and peer expired
+PASS administrator guard considers entire selection
+PASS expired login stays disabled pending native review
+PASS operator protection via login
+PASS operator protection via sudo
+PASS operator protection via ancestors
+PASS operator protection via terminal
+PASS no operator identity prevents account disable
+PASS HA sync blocks access changes
+PASS state-sync peer blocks access changes
+PASS remote authentication requires native review
+PASS read-only list available with remote authentication
+PASS OS UID mismatch rejects the batch
+PASS separate local password never overwritten
+PASS unexpected home refused
+PASS live key drift prevents any user in the batch from changing
+PASS live key drift prevents silent replacement of OS-only keys
+PASS symlinked authorized_keys refused
+PASS writable key directory refused
+PASS native write_config -1 never leads to account synchronization
+PASS failed save journal records review state
+PASS edit between preview and lock refused
+PASS post-save drift stops before account synchronization
+PASS saved XML mismatch detected before regeneration
+PASS partial failure stops later native actions and identifies recovery copy: bad_lock
+PASS partial failure stops later native actions and identifies recovery copy: fail_native
+PASS partial failure stops later native actions and identifies recovery copy: fail_plugin
+PASS partial failure stops later native actions and identifies recovery copy: plugin_race
+PASS partial failure stops later native actions and identifies recovery copy: bad_keys
+PASS GUI-only mail-style identity supported without OS provisioning
+PASS description drift is caught before any native account rewrite
+PASS malformed BooleanField rejected
+PASS reserved UID range is list-only
+PASS GUI-only stored key requires native shell review
+PASS malformed saved data blocks restoration before a write
+PASS preview explains the direction of a policy change
+PASS explicit key ID cannot bypass recovery confirmation
+PASS current operator key warns about recovery without disabling account
+PASS disable a user before editing stored keys
+PASS changing a disabled owner’s key preserves the lock and absent file
+PASS key restore does not unlock its owner
+PASS later owner re-enable restores the reviewed stored policy
+PASS expired owner keeps no live key file
+PASS OS-only UID alias blocks selected key regeneration
+PASS read-only administrator cannot count as a recovery path
+PASS repeated explicit key selectors give a single multi-owner preview
+PASS a separate key edit changes the saved snapshot
+PASS stale key selection refused even when its row still exists
+PASS empty list is explicit
+PASS empty interactive list returns to submenu without prompting for rows
+114 access checks passed. Host actions were simulated with upstream XML and account routines in PHP 8.3.36.
+
+PASS production PBKDF2 and AES-GCM format verified by Node crypto
+PASS visible menu and back
+PASS empty list
+PASS mismatched confirmation
+PASS short passphrase rejected
+PASS rejected encryption publishes nothing
+PASS no plaintext or passphrase in encrypted output
+PASS private file and directory modes
+PASS wrong passphrase rejected
+PASS failed decryption cleaned up
+PASS invalid selection refused
+PASS redacted verification leaves no plaintext
+PASS tamper rejected at byte 0
+PASS tamper rejected at byte 244
+PASS tamper rejected at byte 260
+PASS trailing data rejected
+PASS truncated tag rejected
+PASS decryption cancellation
+PASS exact private decryption
+PASS verification independent of live XML
+PASS private recovery when live XML is invalid
+PASS fresh salt and nonce
+PASS invalid XML rejected 0
+PASS invalid XML rejected 1
+PASS invalid XML rejected 2
+PASS invalid XML rejected 3
+PASS invalid XML rejected 4
+PASS untyped confirmation cancels
+PASS guard admin
+PASS guard ha
+PASS guard version
+PASS guard interfaces
+PASS stale preview rejected
+PASS confirmed restore replaces only the saved configuration
+PASS verified pre-restore safety backup
+PASS encrypt existing backup and preserve source
+PASS native write failure stops restore
+PASS private stage cleanup
+PASS symbolic link refused
+PASS unsafe file permissions refused
+PASS journal excludes secrets
+PASS multi-block archive round trip
+PASS archive block reordering rejected
+PASS late authentication failure
+PASS late failure leaves no recovered archive
+PASS unrecognized JSON refused
+46 recovery checks passed on simulated opnsense.
+
+
+Additional runs excluded from the total
+PHP 8.4  114 access checks passed. Host actions were simulated with upstream XML and account routines in PHP 8.4.27.
+PHP 8.5  114 access checks passed. Host actions were simulated with upstream XML and account routines in PHP 8.5.12.
+PHP 8.3  46 recovery checks passed on simulated opnsense.
+PHP 8.4  46 recovery checks passed on simulated opnsense.
+PHP 8.5  46 recovery checks passed on simulated opnsense.

@@ -1,0 +1,12 @@
+node_modules/
+__pycache__/
+*.py[cod]
+*.log
+*.f30
+*.boot
+*.tgz
+*.tar.gz
+*.zip
+config.xml
+master.passwd.reference
+shadow.reference

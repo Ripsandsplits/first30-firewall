@@ -1,0 +1,23 @@
+{
+  "upstream": {
+    "repository": "https://github.com/opnsense/core",
+    "commit": "906d6da2c70c6dc59660fba52ac00fb5a7036ef5",
+    "date": "2026-11-21T19:38:31Z"
+  },
+  "files": {
+    "auth-review-functions.php": "41aac820f086193aabdd388cff6c4e7aa62692b92550f1e7e51807f2f1ab0f5b",
+    "FilterRule.php": "c8cb6230f54299420d3dfc45798445896b8defe6802cffb3c688597860471c35",
+    "Rule.php": "efec41543df6b2e4a0003d64590cbb96f5cf6654c129a531f9f16e37b26c78c3",
+    "Util.php": "0e06c33d4e7d895309a4e0315d1b2fc243a73a467b727f7a820e9314bc69df9e"
+  },
+  "access_fixtures": {
+    "repository": "https://github.com/opnsense/core",
+    "commit": "218c59f0984fc8adeffa9ed6ba746ea4c5360700",
+    "date": "2026-12-11T11:46:09Z",
+    "files": {
+      "access-auth.php": "1e440f219f954ef207eadc9d4d1581c77c7f2961b6bce21893361da6b527edf0",
+      "access-xml.php": "3ac05289872f4220be5d81a901b2e7787c135c8900f082b47a020f6bb8435231",
+      "access-config.php": "decc62a12e1215417e8b7ba288661ab718504ddb3decf33a7ea9758115aadbe2"
+    }
+  }
+}
